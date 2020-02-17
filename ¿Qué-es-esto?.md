@@ -1,0 +1,19 @@
+**Vuejs Facilito** es una guía en español de Vuejs en formato PDF y cuyo código se concentra aquí mismo, para que esté al alcance de cualquiera que quiera utilizarla y aprender. El objetivo de la guía es claro: ponértelo facilito.
+
+Hay muchos frameworks de JavaScript por ahí que son necesarios en el mercado
+
+![Gif Please Stop](https://media.giphy.com/media/46itMIe0bkQeY/giphy.gif)
+
+pero Vuejs me parece de lejos el más sencillo de entender y utilizar, incluso el que tiene una curva de aprendizaje mucho más rápida y fácil.
+
+## Dónde conseguir la guía
+
+Las guías están publicadas en mi página web, las podrás descargar por [aquí](https://desiremcarmona.com/#/profile).
+
+## ¿Qué requisitos necesito?
+
+¿Sabes HTML, CSS y JavaScript a un nivel medio-avanzado? Estás preparado/a, dale.
+
+## ¿Qué puedo esperar de esta guía?
+
+Ejercicios, explicaciones y ejemplos para que puedas practicar con Vuejs e ir poco a poco descubriendo su funcionamiento.
